@@ -592,6 +592,7 @@
               '<a href="lab-results.html">Lab results</a>' +
             "</nav>" +
           "</div>" +
+          '<p class="cleargrain-credit-row"><a class="cleargrain-credit" href="https://cleargraindocs.com/" style="color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.16em">Built by Cleargrain</a></p>' +
         "</div></div>" +
       "</footer>";
   }
