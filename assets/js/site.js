@@ -582,7 +582,7 @@
           "<p>Always follow the package label. Product availability and shipping eligibility vary by destination. Nothing on this site is medical or legal advice.</p>" +
           '<div class="footer__legal-row">' +
             "<span>© " + new Date().getFullYear() + " " + B.legal + ". All rights reserved.</span>" +
-            '<a class="cleargrain-credit" href="https://cleargraindocs.com/" aria-label="Made with Cleargrain Docs">' +
+            '<a class="cleargrain-credit" href="https://cleargraindocs.com/built/high-pie" aria-label="Made with Cleargrain Docs">' +
               '<img src="assets/img/cleargrain-docs-mark.png?v=' + B.assetVersion + '" alt="" width="34" height="34">' +
               '<span>Made with <strong>Cleargrain Docs</strong></span>' +
             '</a>' +
@@ -592,7 +592,7 @@
               '<a href="lab-results.html">Lab results</a>' +
             "</nav>" +
           "</div>" +
-          '<p class="cleargrain-credit-row"><a class="cleargrain-credit" href="https://cleargraindocs.com/" style="color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.16em"><img src="assets/img/cleargrain-credit-mark.png" alt="" width="20" height="20" style="display:inline-block;vertical-align:middle;margin-inline-end:.4em;object-fit:contain"> Built by Cleargrain</a></p>' +
+          '<p class="cleargrain-credit-row"><a class="cleargrain-credit" href="https://cleargraindocs.com/built/high-pie" style="color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:.16em"><img src="assets/img/cleargrain-credit-mark.png" alt="" width="20" height="20" style="display:inline-block;vertical-align:middle;margin-inline-end:.4em;object-fit:contain"> Built by Cleargrain</a></p>' +
         "</div></div>" +
       "</footer>";
   }
